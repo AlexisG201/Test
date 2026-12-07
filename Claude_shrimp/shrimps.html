@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>冷凍台灣蝦、保存與配送、模擬訂購 | Frozen Taiwan Shrimp, Storage, Delivery and Demo Order | 小桌蝦食</title>
+<meta name="description" content="冷凍台灣蝦為時價；示範包A 600 g、示範包B 300 g；冷凍保存3個月；黑貓冷凍宅配。 Frozen Taiwan shrimp at market price; demo packs of 600 g and 300 g; keeps 3 months frozen.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    
+    <symbol id="shrimp-cooked" viewBox="0 0 200 150">
+      <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M30 38C14 22 34 6 66 8" stroke="#C94F32" stroke-width="2.4"/>
+        <path d="M26 54C8 60 4 86 12 104" stroke="#C94F32" stroke-width="2.4"/>
+        <path d="M60 66l-4 12M76 68l-3 13M92 68l-2 13M108 66l0 13M124 64l3 12" stroke="#C94F32" stroke-width="3"/>
+        <g transform="rotate(-38 112 116)"><ellipse cx="94" cy="116" rx="18" ry="7.5" fill="#C94F32" stroke="none"/></g>
+        <g transform="rotate(0 112 116)"><ellipse cx="94" cy="116" rx="19" ry="7.5" fill="#F2845F" stroke="none"/></g>
+        <g transform="rotate(38 112 116)"><ellipse cx="94" cy="116" rx="18" ry="7.5" fill="#C94F32" stroke="none"/></g>
+        <path d="M150 98C143 112 128 118 112 116" stroke="#F2845F" stroke-width="20"/>
+        <path d="M130 45C150 57 160 78 150 98" stroke="#F2845F" stroke-width="29"/>
+        <path d="M48 50C70 32 105 30 130 45" stroke="#F2845F" stroke-width="35"/>
+        <path d="M50 58C72 44 104 43 128 56" stroke="#FFD2BE" stroke-width="9" opacity=".55"/>
+        <path d="M48 50C70 32 105 30 130 45" stroke="#C94F32" stroke-width="35" stroke-linecap="butt" stroke-dasharray="1.6 15" opacity=".35"/>
+        <path d="M130 45C150 57 160 78 150 98" stroke="#C94F32" stroke-width="29" stroke-linecap="butt" stroke-dasharray="1.6 13" opacity=".35"/>
+      </g>
+      <path d="M36 34L6 20 30 56Z" fill="#C94F32"/>
+      <ellipse cx="44" cy="56" rx="26" ry="24" fill="#F2845F"/>
+      <ellipse cx="40" cy="64" rx="16" ry="9" fill="#FFD2BE" opacity=".55"/>
+      <circle cx="36" cy="50" r="6.5" fill="#5B3A29"/><circle cx="34" cy="48" r="2" fill="#FFFFFF"/>
+      
+    </symbol>
+    
+    <symbol id="shrimp-frozen" viewBox="0 0 200 150">
+      <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M30 38C14 22 34 6 66 8" stroke="#D58E86" stroke-width="2.4"/>
+        <path d="M26 54C8 60 4 86 12 104" stroke="#D58E86" stroke-width="2.4"/>
+        <path d="M60 66l-4 12M76 68l-3 13M92 68l-2 13M108 66l0 13M124 64l3 12" stroke="#D58E86" stroke-width="3"/>
+        <g transform="rotate(-38 112 116)"><ellipse cx="94" cy="116" rx="18" ry="7.5" fill="#D58E86" stroke="none"/></g>
+        <g transform="rotate(0 112 116)"><ellipse cx="94" cy="116" rx="19" ry="7.5" fill="#F6CFC4" stroke="none"/></g>
+        <g transform="rotate(38 112 116)"><ellipse cx="94" cy="116" rx="18" ry="7.5" fill="#D58E86" stroke="none"/></g>
+        <path d="M150 98C143 112 128 118 112 116" stroke="#F6CFC4" stroke-width="20"/>
+        <path d="M130 45C150 57 160 78 150 98" stroke="#F6CFC4" stroke-width="29"/>
+        <path d="M48 50C70 32 105 30 130 45" stroke="#F6CFC4" stroke-width="35"/>
+        <path d="M50 58C72 44 104 43 128 56" stroke="#FFFFFF" stroke-width="9" opacity=".55"/>
+        <path d="M48 50C70 32 105 30 130 45" stroke="#D58E86" stroke-width="35" stroke-linecap="butt" stroke-dasharray="1.6 15" opacity=".35"/>
+        <path d="M130 45C150 57 160 78 150 98" stroke="#D58E86" stroke-width="29" stroke-linecap="butt" stroke-dasharray="1.6 13" opacity=".35"/>
+      </g>
+      <path d="M36 34L6 20 30 56Z" fill="#D58E86"/>
+      <ellipse cx="44" cy="56" rx="26" ry="24" fill="#F6CFC4"/>
+      <ellipse cx="40" cy="64" rx="16" ry="9" fill="#FFFFFF" opacity=".55"/>
+      <circle cx="36" cy="50" r="6.5" fill="#5B3A29"/><circle cx="34" cy="48" r="2" fill="#FFFFFF"/>
+      
+      <g stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" opacity=".9">
+        <path d="M96 24v10M91 29h10"/><path d="M142 56v9M137.5 60.5h9"/><path d="M60 78v8M56 82h8"/>
+      </g>
+    </symbol>
+    <linearGradient id="dusk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F7A57C"/><stop offset=".55" stop-color="#FFD0A0"/><stop offset="1" stop-color="#FFE9C8"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#FFE2A0" stop-opacity=".95"/><stop offset="1" stop-color="#FFE2A0" stop-opacity="0"/>
+    </radialGradient>
+    <symbol id="snow" viewBox="-12 -12 24 24">
+      <g stroke="currentColor" stroke-width="2.2" stroke-linecap="round" fill="none">
+        <path d="M0-10V10M-8.7-5L8.7 5M-8.7 5L8.7-5"/>
+        <path d="M-3-8.5L0-6l3-2.5M-3 8.5L0 6l3 2.5"/>
+      </g>
+    </symbol>
+  </defs>
+</svg>
+<a class="skip" href="#main">跳到主要內容 / Skip to main content</a>
+<div class="demo-banner" role="note"><span lang="zh-Hant"><b>課堂專題，與任何海鮮品牌無關，不接受訂購或付款。</b></span><span lang="en">Class project. Not related to any seafood brand. No orders or payments accepted.</span></div>
+<header class="site-header">
+  <div class="header-in">
+    <a class="brand" href="index.html" aria-label="小桌蝦食 Little Table Shrimp，回到首頁 / back to Home">
+      <svg viewBox="0 0 60 48" aria-hidden="true" focusable="false" class="logo-mark">
+  <rect x="6" y="36" width="48" height="6" rx="3" fill="#9A6238"/>
+  <use href="#shrimp-cooked" x="8" y="2" width="46" height="35"/>
+</svg>
+      <span class="brand-name">小桌蝦食<small lang="en">Little Table Shrimp</small></span>
+    </a>
+    <nav class="nav" aria-label="主選單 / Main menu"><a href="index.html">首頁<small lang="en">Home</small></a><a href="shrimps.html" aria-current="page">台灣蝦<small lang="en">Shrimps</small></a><a href="our-story.html">我們的故事<small lang="en">Our Story</small></a><a href="faq.html">常見問題<small lang="en">FAQ</small></a></nav>
+  </div>
+</header>
+<main id="main">
+
+<section class="hero" style="padding-bottom:30px">
+  <div class="wrap">
+    <h1>台灣蝦<span class="en" lang="en">Taiwan Shrimp</span></h1>
+    <p class="lead" lang="zh-Hant">冷凍台灣蝦，冷凍宅配到家。先看價格，再看保存與配送，最後可以試試模擬訂購。</p>
+    <p class="lead" lang="en">Frozen Taiwan shrimp, delivered frozen to your door. See the price first, then storage and delivery, then try the demo order.</p>
+    <ul class="toc" style="margin-top:14px">
+      <li><a href="#price">價格 Price</a></li>
+      <li><a href="#storage-delivery">保存與配送 Storage &amp; Delivery</a></li>
+      <li><a href="#cart">模擬訂購 Demo Order</a></li>
+    </ul>
+  </div>
+</section>
+
+<section id="price">
+  <div class="wrap">
+    <span class="tag demo">示範資訊 / Demo information</span>
+    <h2>台灣蝦多少錢？<span class="en" lang="en">How much is Taiwan shrimp?</span></h2>
+    <div class="bi cols"><div class="zh" lang="zh-Hant"><p class="lead"><b>台灣蝦是時價，價格可能變動。</b>下方兩種包裝是課堂示範用，價格為示範價格（非真實售價）。</p></div><div class="en-block" lang="en"><p class="lead"><b>Taiwan shrimp is sold at market price, and the price may change.</b> The two packs below are for the class demo. Their prices are demo prices (not real selling prices).</p></div></div>
+    <div class="cards two" style="margin-top:18px">
+      
+<article class="card product" style="padding:0;overflow:hidden">
+  <figure class="art-fig"><svg viewBox="0 0 520 380" role="img" aria-labelledby="t-packA" class="art">
+  <title id="t-packA">AI 示意圖：冷凍蝦包裝 / AI illustration: Demo Pack A, 600 g bag of frozen Taiwan shrimp</title>
+  <rect width="520" height="380" fill="#FDEBD5"/>
+  <circle cx="260" cy="190" r="170" fill="#FFF3E2"/>
+  <ellipse cx="260" cy="350" rx="170" ry="16" fill="#E8C6A0"/>
+  
+  <g>
+    <path d="M150.0 40l9.2 12l9.2 -12M168.3 40l9.2 12l9.2 -12M186.7 40l9.2 12l9.2 -12M205.0 40l9.2 12l9.2 -12M223.3 40l9.2 12l9.2 -12M241.7 40l9.2 12l9.2 -12M260.0 40l9.2 12l9.2 -12M278.3 40l9.2 12l9.2 -12M296.7 40l9.2 12l9.2 -12M315.0 40l9.2 12l9.2 -12M333.3 40l9.2 12l9.2 -12M351.7 40l9.2 12l9.2 -12" fill="none" stroke="#C9D8E4" stroke-width="3"/>
+    <rect x="150" y="50" width="220" height="290" rx="22" fill="#EAF3FA"/>
+    <rect x="160" y="66" width="200" height="156.0" rx="16" fill="#CFE3F2"/>
+    <use href="#shrimp-frozen" x="163.2" y="82.0" width="92.4" height="69.3"/><use href="#shrimp-frozen" x="242.4" y="70.0" width="92.4" height="69.3"/><use href="#shrimp-frozen" x="172.0" y="142.0" width="92.4" height="69.3"/><use href="#shrimp-frozen" x="255.6" y="136.0" width="92.4" height="69.3"/>
+    <rect x="164" y="238.0" width="192" height="84.0" rx="12" fill="#C94F32"/>
+    <text x="180" y="298.0" font-size="51" font-weight="700" fill="#FFFFFF" font-family="Georgia,serif">A</text>
+    <text x="340" y="295.0" font-size="32" font-weight="700" fill="#FFFFFF" text-anchor="end" font-family="Arial,sans-serif">600 g</text>
+    <use href="#snow" x="318" y="76" width="30" height="30" style="color:#7FA9C8"/>
+    <path d="M168 78c-6 20-6 44 0 70" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" fill="none" opacity=".6"/>
+  </g>
+  <g fill="#FFFFFF" opacity=".8"><circle cx="80" cy="80" r="5"/><circle cx="450" cy="120" r="4"/><circle cx="430" cy="290" r="6"/><circle cx="90" cy="270" r="4"/></g>
+</svg><figcaption><span lang="zh-Hant">AI 示意圖，非實際商品</span> / <span lang="en">AI illustration, not the actual product</span></figcaption></figure>
+  <div class="body">
+    <h3>示範包A<span class="en" lang="en">Demo Pack A</span></h3>
+    <p class="sub"><span lang="zh-Hant">冷凍台灣蝦，600 g</span> / <span lang="en">Frozen Taiwan shrimp, 600 g</span></p>
+    <p class="price">NT$400</p>
+    <p class="price-note"><span lang="zh-Hant">示範價格（非真實售價）</span> / <span lang="en">Demo price (not a real selling price)</span></p>
+    <button type="button" class="btn" data-add="A">加入購物車<small lang="en">Add to cart</small></button>
+    <p class="status" data-add-status="A" role="status"></p>
+  </div>
+</article>
+      
+<article class="card product" style="padding:0;overflow:hidden">
+  <figure class="art-fig"><svg viewBox="0 0 520 380" role="img" aria-labelledby="t-packB" class="art">
+  <title id="t-packB">AI 示意圖：冷凍蝦包裝 / AI illustration: Demo Pack B, 300 g bag of frozen Taiwan shrimp</title>
+  <rect width="520" height="380" fill="#FDEBD5"/>
+  <circle cx="260" cy="190" r="170" fill="#FFF3E2"/>
+  <ellipse cx="260" cy="350" rx="170" ry="16" fill="#E8C6A0"/>
+  
+  <g>
+    <path d="M170.0 90l7.5 12l7.5 -12M185.0 90l7.5 12l7.5 -12M200.0 90l7.5 12l7.5 -12M215.0 90l7.5 12l7.5 -12M230.0 90l7.5 12l7.5 -12M245.0 90l7.5 12l7.5 -12M260.0 90l7.5 12l7.5 -12M275.0 90l7.5 12l7.5 -12M290.0 90l7.5 12l7.5 -12M305.0 90l7.5 12l7.5 -12M320.0 90l7.5 12l7.5 -12M335.0 90l7.5 12l7.5 -12" fill="none" stroke="#C9D8E4" stroke-width="3"/>
+    <rect x="170" y="100" width="180" height="240" rx="22" fill="#EAF3FA"/>
+    <rect x="180" y="116" width="160" height="130.0" rx="16" fill="#CFE3F2"/>
+    <use href="#shrimp-frozen" x="184.4" y="120.0" width="75.6" height="56.7"/><use href="#shrimp-frozen" x="245.6" y="155.0" width="75.6" height="56.7"/>
+    <rect x="184" y="255.0" width="152" height="70.0" rx="12" fill="#B5603F"/>
+    <text x="200" y="305.0" font-size="42" font-weight="700" fill="#FFFFFF" font-family="Georgia,serif">B</text>
+    <text x="320" y="302.5" font-size="26" font-weight="700" fill="#FFFFFF" text-anchor="end" font-family="Arial,sans-serif">300 g</text>
+    <use href="#snow" x="298" y="126" width="30" height="30" style="color:#7FA9C8"/>
+    <path d="M188 128c-6 20-6 44 0 70" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" fill="none" opacity=".6"/>
+  </g>
+  <g fill="#FFFFFF" opacity=".8"><circle cx="80" cy="80" r="5"/><circle cx="450" cy="120" r="4"/><circle cx="430" cy="290" r="6"/><circle cx="90" cy="270" r="4"/></g>
+</svg><figcaption><span lang="zh-Hant">AI 示意圖，非實際商品</span> / <span lang="en">AI illustration, not the actual product</span></figcaption></figure>
+  <div class="body">
+    <h3>示範包B<span class="en" lang="en">Demo Pack B</span></h3>
+    <p class="sub"><span lang="zh-Hant">冷凍台灣蝦，300 g</span> / <span lang="en">Frozen Taiwan shrimp, 300 g</span></p>
+    <p class="price">NT$220</p>
+    <p class="price-note"><span lang="zh-Hant">示範價格（非真實售價）</span> / <span lang="en">Demo price (not a real selling price)</span></p>
+    <button type="button" class="btn" data-add="B">加入購物車<small lang="en">Add to cart</small></button>
+    <p class="status" data-add-status="B" role="status"></p>
+  </div>
+</article>
+    </div>
+    <div class="btn-row">
+      <button type="button" class="btn alt" data-ask aria-expanded="false" aria-controls="ask-box">查詢今日價格（模擬）<small lang="en">Ask today's price (demo)</small></button>
+    </div>
+    <div class="ask-box" id="ask-box" hidden role="note">
+      <span lang="zh-Hant">這是示範網站，沒有人會回覆，也不會查詢真實價格。台灣蝦為時價，實際價格會變動。</span><br>
+      <span lang="en">This is a demo site. Nobody will reply and no real price is looked up. Taiwan shrimp is sold at market price, which can change.</span>
+    </div>
+  </div>
+</section>
+
+<section id="storage-delivery" style="background:var(--wall)">
+  <div class="wrap">
+    <span class="tag demo">示範資訊，非真實商品條款 / Demo information, not real terms</span>
+    <h2>保存與配送<span class="en" lang="en">Storage &amp; Delivery</span></h2>
+    <div class="facts">
+      <div class="fact">
+        <h3>台灣蝦可以保存多久？<span class="en" lang="en">How long does it keep?</span></h3>
+        <div class="bi cols"><div class="zh" lang="zh-Hant"><p><b>冷凍保存 3 個月。</b></p></div><div class="en-block" lang="en"><p><b>Frozen: 3 months.</b></p></div></div>
+      </div>
+      <div class="fact">
+        <h3>怎麼煮？<span class="en" lang="en">How do I cook it?</span></h3>
+        <div class="bi cols"><div class="zh" lang="zh-Hant"><p>汆燙（放進滾水煮熟）或鹽烤，兩種都簡單。</p></div><div class="en-block" lang="en"><p>Blanch it (cook in boiling water) or salt-grill it. Both are simple.</p></div></div>
+      </div>
+      <div class="fact">
+        <h3>怎麼送到家？<span class="en" lang="en">How is it delivered?</span></h3>
+        <div class="bi cols"><div class="zh" lang="zh-Hant"><p><b>黑貓冷凍宅配。</b>黑貓是台灣的宅配公司。</p></div><div class="en-block" lang="en"><p><b>Black Cat (T-CAT) frozen home delivery.</b> Black Cat is a courier company in Taiwan.</p></div></div>
+      </div>
+      <div class="fact">
+        <h3>運費與到貨時間<span class="en" lang="en">Delivery fee and arrival time</span></h3>
+        <div class="bi cols"><div class="zh" lang="zh-Hant"><p><b>滿 3,000 元免運。</b>未滿 3,000 元，運費會在下單時告知。到貨時間依宅配公司的排程而定。</p></div><div class="en-block" lang="en"><p><b>Free delivery on orders of NT$3,000 or more.</b> For smaller orders, the delivery fee is given at ordering. Arrival depends on the courier's schedule.</p></div></div>
+      </div>
+    </div>
+    <div class="cards two" style="margin-top:20px">
+      <figure class="art-fig"><svg viewBox="0 0 800 340" role="img" aria-labelledby="t-cook" class="art">
+  <title id="t-cook">AI 示意圖：汆燙與鹽烤兩種煮法 / AI illustration: two ways to cook, blanching in a pot and salt-grilling in a pan</title>
+  <rect width="800" height="340" fill="#FDEBD5"/>
+  <rect y="270" width="800" height="70" fill="#EBC9A0"/>
+  <!-- pot -->
+  <clipPath id="potclip"><rect x="0" y="0" width="270" height="56"/></clipPath>
+  <g transform="translate(70 80)">
+    <rect x="10" y="40" width="250" height="150" rx="22" fill="#8A97A3"/>
+    <rect x="0" y="34" width="270" height="20" rx="10" fill="#A5B1BC"/>
+    <rect x="-34" y="60" width="44" height="14" rx="7" fill="#6D7A86"/><rect x="270" y="60" width="44" height="14" rx="7" fill="#6D7A86"/>
+    <ellipse cx="135" cy="46" rx="118" ry="14" fill="#9FD3E8"/>
+    <g fill="#FFFFFF" opacity=".85"><circle cx="70" cy="44" r="5"/><circle cx="110" cy="50" r="4"/><circle cx="196" cy="44" r="6"/><circle cx="160" cy="52" r="3.5"/></g>
+    <g clip-path="url(#potclip)"><use href="#shrimp-cooked" x="92" y="14" width="80" height="60"/></g>
+    <ellipse cx="135" cy="46" rx="118" ry="14" fill="#9FD3E8" opacity=".45"/>
+    <g fill="#FFFFFF" opacity=".9"><circle cx="100" cy="52" r="4"/><circle cx="168" cy="50" r="3.5"/><circle cx="140" cy="38" r="3"/></g>
+    <path d="M80 20c-10-21 10-35 0-49s10-14 0-21" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.7"/><path d="M135 10c-10-24 10-40 0-56s10-16 0-24" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.7"/><path d="M200 20c-10-20 10-33 0-46s10-13 0-20" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.55"/>
+    <rect x="30" y="190" width="210" height="14" rx="7" fill="#6D7A86"/>
+  </g>
+  <!-- pan -->
+  <g transform="translate(440 120)">
+    <ellipse cx="140" cy="100" rx="150" ry="40" fill="#4B4A52"/>
+    <ellipse cx="140" cy="94" rx="132" ry="32" fill="#6A6872"/>
+    <rect x="270" y="88" width="110" height="18" rx="9" fill="#4B4A52"/>
+    <use href="#shrimp-cooked" x="56" y="50" width="88" height="66"/>
+    <use href="#shrimp-cooked" x="134" y="56" width="88" height="66"/>
+    <g fill="#FFFFFF"><circle cx="50" cy="100" r="2.4"/><circle cx="104" cy="112" r="2.4"/><circle cx="170" cy="104" r="2.4"/><circle cx="210" cy="96" r="2.4"/><circle cx="130" cy="86" r="2.4"/><circle cx="90" cy="86" r="2.4"/><circle cx="196" cy="116" r="2.4"/></g>
+    <path d="M110 40c-10-21 10-35 0-49s10-14 0-21" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.7"/><path d="M180 44c-10-24 10-40 0-56s10-16 0-24" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.55"/>
+  </g>
+  <rect x="500" y="262" width="230" height="14" rx="7" fill="#C98A57"/>
+</svg><figcaption><span lang="zh-Hant">AI 示意圖，非實際商品</span> / <span lang="en">AI illustration, not the actual product</span></figcaption></figure>
+      <figure class="art-fig"><svg viewBox="0 0 760 400" role="img" aria-labelledby="t-del" class="art">
+  <title id="t-del">AI 示意圖：門口的冷凍保冷箱 / AI illustration: an insulated frozen-delivery box on a doorstep</title>
+  <rect width="760" height="400" fill="#FDEBD5"/>
+  <rect y="330" width="760" height="70" fill="#E8C6A0"/>
+  <!-- door -->
+  <rect x="420" y="40" width="250" height="300" rx="10" fill="#B07547"/>
+  <rect x="440" y="62" width="95" height="120" rx="6" fill="#C98A57"/><rect x="555" y="62" width="95" height="120" rx="6" fill="#C98A57"/>
+  <rect x="440" y="200" width="95" height="120" rx="6" fill="#C98A57"/><rect x="555" y="200" width="95" height="120" rx="6" fill="#C98A57"/>
+  <circle cx="545" cy="192" r="9" fill="#F4B942"/>
+  <rect x="400" y="330" width="290" height="14" rx="6" fill="#D9AF82"/>
+  <!-- welcome mat -->
+  <rect x="470" y="344" width="170" height="22" rx="6" fill="#9DB89F"/><path d="M486 355h138" stroke="#FFFFFF" stroke-width="3" stroke-dasharray="6 6"/>
+  <!-- cooler box -->
+  <g transform="translate(120 190)">
+    <rect x="0" y="30" width="260" height="130" rx="14" fill="#F7FBFF"/>
+    <rect x="-8" y="6" width="276" height="42" rx="12" fill="#DCEBF6"/>
+    <rect x="100" y="6" width="60" height="154" fill="#CFE3F2" opacity=".7"/>
+    <circle cx="130" cy="98" r="34" fill="#FFFFFF"/>
+    <use href="#snow" x="104" y="72" width="52" height="52" style="color:#6FA3C7"/>
+    <path d="M30 124h50M180 124h50" stroke="#B9CFE0" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <!-- little frost sparkles -->
+  <g stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"><path d="M96 190v14M89 197h14M376 170v12M370 176h12M330 150v10M325 155h10"/></g>
+  <!-- wall lamp -->
+  <circle cx="350" cy="90" r="60" fill="url(#glow)"/>
+  <rect x="342" y="74" width="16" height="32" rx="6" fill="#F4B942"/>
+  <!-- plant -->
+  <g transform="translate(700 250)"><path d="M0 80h48l-6 0-6 80H6z" fill="#C77C55" transform="translate(-6 -30)"/>
+    <path d="M18 50C-4 28 2 4 14-8 20 14 30 30 18 50z" fill="#5F8467"/><path d="M18 50C40 30 44 8 32-6 26 16 14 32 18 50z" fill="#9DB89F"/></g>
+</svg><figcaption><span lang="zh-Hant">AI 示意圖，非實際商品</span> / <span lang="en">AI illustration, not the actual product</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="cart">
+  <div class="wrap">
+    <h2>模擬訂購<span class="en" lang="en">Demo Order (Shopping Cart)</span></h2>
+    <div class="bi cols"><div class="zh" lang="zh-Hant"><p class="lead"><b>這不是真的訂單。</b>購物車只是示範：不會送出資料，也不會收款。</p></div><div class="en-block" lang="en"><p class="lead"><b>This is not a real order.</b> The cart is only a demo. It sends no data and takes no money.</p></div></div>
+    
+<div class="cart-panel" id="cart-panel">
+  <div class="cart-warn" role="note"><b lang="zh-Hant">課堂專題，與任何海鮮品牌無關，不接受訂購或付款。</b><br><b lang="en">Class project. Not related to any seafood brand. No orders or payments accepted.</b><br>
+    <span lang="zh-Hant">此購物車只是示範：不會送出資料，也不會收款。</span> <span lang="en">This cart is only a demo. It sends no data and takes no money.</span></div>
+  <ol class="stepper" id="stepper" aria-label="步驟 / Steps">
+    <li>1 購物車<br><span lang="en">Cart</span></li>
+    <li>2 送貨資料<br><span lang="en">Delivery details</span></li>
+    <li>3 確認訂單<br><span lang="en">Review</span></li>
+    <li>4 模擬付款<br><span lang="en">Mock payment</span></li>
+    <li>5 結果<br><span lang="en">Result</span></li>
+  </ol>
+  <p class="sr-only" id="cart-live" role="status" aria-live="polite"></p>
+
+  <div class="screen" id="screen-cart">
+    <h3>1. 購物車<span class="en" lang="en">Cart</span></h3>
+    <div class="btn-row" style="margin:0 0 8px">
+      <button type="button" class="btn alt" data-add="A">加入示範包A<small lang="en">Add Demo Pack A</small></button>
+      <button type="button" class="btn alt" data-add="B">加入示範包B<small lang="en">Add Demo Pack B</small></button>
+    </div>
+    <div id="cart-list"></div>
+    <div class="subtotal"><span>商品小計（未含運費）<span class="en" lang="en" style="display:block;font-size:.8em;font-weight:600;color:var(--brown-soft)">Item subtotal (delivery not included)</span></span><span class="amt" id="subtotal-amt">NT$0</span></div>
+    <p class="err" id="cart-msg" role="alert" style="color:#B3261E;font-weight:700"></p>
+    <div class="cart-nav"><span></span>
+      <button type="button" class="btn" data-go="details">下一步：送貨資料<small lang="en">Next: Delivery details</small></button></div>
+  </div>
+
+  <div class="screen" id="screen-details" hidden>
+    <h3>2. 送貨資料（示範，不可修改）<span class="en" lang="en">Delivery details (demo, read-only)</span></h3>
+    <div class="form-lock">
+      <label class="field"><span>姓名 / Name</span><input type="text" value="測試顧客 / Test Customer" readonly aria-readonly="true"></label>
+      <label class="field"><span>電話 / Phone</span><input type="text" value="0000-000-000" readonly aria-readonly="true"></label>
+      <label class="field"><span>地址 / Address</span><input type="text" value="示範市測試路0號 / 0 Test Road, Demo City" readonly aria-readonly="true"></label>
+      <label class="field"><span>Email</span><input type="text" value="demo@example.com" readonly aria-readonly="true"></label>
+    </div>
+    <p class="price-note" style="margin-top:10px">這些是虛構資料，無法修改。 / These details are fake and cannot be changed.</p>
+    <div class="cart-nav">
+      <button type="button" class="btn alt" data-go="cart">返回<small lang="en">Back</small></button>
+      <button type="button" class="btn" data-go="review">確認訂單內容<small lang="en">Review order</small></button></div>
+  </div>
+
+  <div class="screen" id="screen-review" hidden>
+    <h3>3. 確認訂單內容<span class="en" lang="en">Review order</span></h3>
+    <table class="review-table">
+      <thead><tr><th>商品 / Item</th><th>金額 / Amount</th></tr></thead>
+      <tbody id="review-body"></tbody>
+      <tfoot><tr><th>商品小計（未含運費）<br><span lang="en">Item subtotal (delivery not included)</span></th><th id="review-subtotal"></th></tr></tfoot>
+    </table>
+    <p class="price-note" style="margin-top:10px">運費：於下單時告知（本示範不計算）。 / Delivery fee: given at ordering (not calculated in this demo).<br>
+      送貨資料：測試顧客，示範市測試路0號。 / Delivery to: Test Customer, 0 Test Road, Demo City.</p>
+    <div class="cart-nav">
+      <button type="button" class="btn alt" data-go="details">返回<small lang="en">Back</small></button>
+      <button type="button" class="btn" data-go="pay">模擬付款<small lang="en">Mock payment</small></button></div>
+  </div>
+
+  <div class="screen" id="screen-pay" hidden>
+    <h3>4. 模擬付款<span class="en" lang="en">Mock payment</span></h3>
+    <p>請選擇一個模擬付款方式。這裡沒有卡號欄位，也不會付款。<br><span lang="en">Choose a mock payment option. There is no card number box and no payment is made.</span></p>
+    <button type="button" class="pay-opt" id="pay-mock" aria-pressed="false"><svg viewBox="0 0 40 30" aria-hidden="true" focusable="false"><rect x="1.5" y="1.5" width="37" height="27" rx="5" fill="#EEE6DD" stroke="#6B4A38" stroke-width="2"/><rect x="1.5" y="7" width="37" height="6" fill="#6B4A38"/><rect x="6" y="19" width="14" height="3.5" rx="1.7" fill="#6B4A38"/></svg><span>模擬信用卡 / Mock credit card</span></button>
+    <div class="cart-nav">
+      <button type="button" class="btn alt" data-go="review">返回<small lang="en">Back</small></button>
+      <button type="button" class="btn" id="pay-confirm" data-go="result" disabled>確認模擬付款<small lang="en">Confirm mock payment</small></button></div>
+  </div>
+
+  <div class="screen" id="screen-result" hidden>
+    <h3>5. 結果<span class="en" lang="en">Result</span></h3>
+    <div class="result">
+      <div class="tick" aria-hidden="true">✓</div>
+      <p class="lead"><b>模擬完成：未成立訂單，未收取任何款項。</b></p>
+      <p class="lead"><b lang="en">Demo complete. No order was placed and no money was taken.</b></p>
+      <div class="cart-nav" style="justify-content:center">
+        <button type="button" class="btn alt" data-go="pay">返回<small lang="en">Back</small></button>
+        <button type="button" class="btn" id="restart">重新開始<small lang="en">Start over</small></button></div>
+    </div>
+  </div>
+</div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="box" role="note">
+      <b lang="zh-Hant">課堂專題，與任何海鮮品牌無關，不接受訂購或付款。</b><br><b lang="en">Class project. Not related to any seafood brand. No orders or payments accepted.</b>
+    </div>
+    <p lang="zh-Hant">所有圖片均為 AI 示意圖，非實際商品。網站上的姓名與聯絡資料皆為虛構。</p>
+    <p lang="en">All pictures are AI illustrations, not the actual product. All names and contact details on this site are fake.</p>
+    <p><small>小桌蝦食 Little Table Shrimp, 2026</small></p>
+  </div>
+</footer>
+<script src="assets/cart.js"></script>
+</body>
+</html>
